@@ -8,6 +8,21 @@ description: Release notes of DHTMLX Spreadsheet with the new functionality, upd
 
 If you are updating Spreadsheet from an older version, check [Migration to Newer Version](migration.md) for details.
 
+## Version 6.0.5
+
+Released on December 10, 2026
+
+### Fixes
+
+- A comma between numeric arguments was removed from a typed formula, for example, `=SUM(1,2)` became `=SUM(12)`
+- Formula results were rounded to 8 decimal places
+- Formula errors were shown as `#ERROR` instead of the Excel error codes
+- `SUM`, `AVERAGE`, `MIN`, `MAX` and `PRODUCT` ignored cells with errors instead of returning the error
+- `ISNUMBER`, `N`, `ISBLANK`, `LEFT`, `RIGHT`, `MOD`, `SQRT` and `ABS` returned different results than Excel
+- Import of an .xlsx file with a data validation list failed
+- After import, a data validation list that referred to a range on the same sheet marked valid values as invalid
+- No error message was shown when the import of an .xlsx file failed
+
 ## Version 6.0.4
 
 Released on November 2, 2026
