@@ -8,6 +8,21 @@ description: Versionshinweise zu DHTMLX Spreadsheet mit neuen Funktionen, Aktual
 
 Wenn Sie Spreadsheet von einer älteren Version aktualisieren, lesen Sie die [Migration auf eine neuere Version](migration.md) für Details.
 
+## Version 6.0.5 {#version-605}
+
+Veröffentlicht am 10. Dezember 2026
+
+### Fehlerbehebungen {#fixes-605}
+
+- Ein Komma zwischen numerischen Argumenten wurde aus einer eingegebenen Formel entfernt, zum Beispiel wurde `=SUM(1,2)` zu `=SUM(12)`
+- Formelergebnisse wurden auf 8 Dezimalstellen gerundet
+- Formelfehler wurden als `#ERROR` anstelle der Excel-Fehlercodes angezeigt
+- `SUM`, `AVERAGE`, `MIN`, `MAX` und `PRODUCT` ignorierten Zellen mit Fehlern, anstatt den Fehler zurückzugeben
+- `ISNUMBER`, `N`, `ISBLANK`, `LEFT`, `RIGHT`, `MOD`, `SQRT` und `ABS` lieferten andere Ergebnisse als Excel
+- Der Import einer .xlsx-Datei mit einer Datenvalidierungsliste schlug fehl
+- Nach dem Import markierte eine Datenvalidierungsliste, die sich auf einen Bereich auf demselben Tabellenblatt bezog, gültige Werte als ungültig
+- Beim Fehlschlagen des Imports einer .xlsx-Datei wurde keine Fehlermeldung angezeigt
+
 ## Version 6.0.4 {#version-604}
 
 Veröffentlicht am 2. November 2026
